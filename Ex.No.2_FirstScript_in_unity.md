@@ -36,7 +36,9 @@ public class FirstScript : MonoBehaviour
 ```
 ### Output:
 
+<img width="1494" height="884" alt="image" src="https://github.com/user-attachments/assets/3c84a3a3-ed23-4c13-a9e8-51e77af604c1" />
 
+<img width="943" height="276" alt="image" src="https://github.com/user-attachments/assets/65d4c4fd-2c9f-4f3d-b4c3-19a523fae78d" />
 ### Result:
 Thus the welcome script was printed on Console Window  sucessfully.
 
